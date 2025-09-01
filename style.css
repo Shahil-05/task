@@ -1,0 +1,94 @@
+:root {
+  --primary: #4a90e2;
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --card-bg: #f1f1f1;
+}
+
+body.dark {
+  --bg: #1a1a1a;
+  --text: #f1f1f1;
+  --card-bg: #2a2a2a;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background 0.3s, color 0.3s;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 0;
+}
+
+.hero {
+  background: linear-gradient(135deg, #4a90e2, #6dd5ed);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero span {
+  color: #ffeb3b;
+}
+
+button {
+  padding: 10px 20px;
+  background: #fff;
+  color: #333;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.about, .skills, .projects, .contact {
+  text-align: center;
+}
+
+.skill-tags span {
+  display: inline-block;
+  margin: 8px;
+  padding: 10px 16px;
+  background: var(--card-bg);
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.project-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 20px;
+  width: 280px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
